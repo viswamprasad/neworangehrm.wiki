@@ -7,6 +7,7 @@
 * parameterized testing, test grouping
 * drill down reports
 * CI/CD integration
+* implement logging and log levels for debug purpose using log4j
 
 ## Test execution/reporting requirements...
 * feature/component level testing
